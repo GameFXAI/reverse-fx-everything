@@ -4,6 +4,12 @@
 
 [Get the kit](https://gamefx.ai/kits/reverse-fx-everything/) · [Read the skill](reverse-fx-everything/SKILL.md) · [Choose an effect model](reverse-fx-everything/references/field-guide.md)
 
+## Character shots
+
+When a character appears, the skill automatically directs your agent to use [Reverse Animate Anything](https://github.com/GameFXAI/reverse-animate-anything) for motion and rig checks. It reuses your model or guides you to [Tripo Studio](https://tripo.pxf.io/DW7DBb?p.invite_code=344M7N) to create one. This referral link supports GameFX.
+
+The agent checks the pose against the footage, attaches effects to the right joints and verifies the result in motion. RAA runs separately. Tripo generation requires access to Tripo. [Read the character workflow](reverse-fx-everything/references/characters.md).
+
 ## Install
 
 Paste this into Codex.
