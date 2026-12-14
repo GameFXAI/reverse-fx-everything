@@ -1,0 +1,4 @@
+interface:
+  display_name: "Soulfist VFX"
+  short_description: "Rebuild a cast from footage and verify it in free orbit"
+  default_prompt: "Use $soulfist-vfx to reconstruct this attack from the supplied video, then verify its motion and depth in free play."
