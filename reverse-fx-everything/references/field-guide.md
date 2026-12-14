@@ -1,6 +1,29 @@
-# Soulfist field notes
+# Choosing a model for an effect
 
-A portable version of the process used on a 60 fps beam and a falling orb. The numbers describe that study. Refit them for each new shot. All coordinates and paths below are local to the new project.
+Choose the smallest set of independently timed layers that can explain the reference. These are starting points. Use only the cases that apply.
+
+| Visible behavior | Model to test | Measurement that can disprove it |
+| --- | --- | --- |
+| A trail curves behind its moving origin | Sweep a ribbon or tube along stored positions, fading by age | Turn sharply and compare the old path, taper and twist |
+| Sparks separate, fall and bounce | Emit seeded particles with initial velocity, drag, gravity and collision | Track apex, first contact, rebound and landing spread |
+| Smoke rolls around a moving obstacle | Advect density and temperature through a field, or layer animated volumes | Track drift, expanding edges, holes and occlusion |
+| Fire brightens nearby surfaces | Separate hot core, cooler exterior, embers and incident light | Compare exposure on a nearby neutral patch with the flame hidden |
+| A fluid splits and pools | Animate a surface or signed distance field and detach ballistic drops | Compare spread, breakup, wet edge and drying time |
+| Weather continues while the camera moves | Distribute particles in depth with a consistent world wind | Pan and look for parallax, gaps and particles sliding on the floor |
+| A graphic reveals another layer | Animate a mask, path, displacement or distance field in composition space | Compare edge profile, easing, anchor and transparency at multiple sizes |
+| A lens pulse crosses the frame | Project the event origin, then displace samples over time | Compare displacement on a stationary feature and the return to rest |
+
+## Continuous motion and loops
+
+Measure the time for a recognizable feature to cross two landmarks. Use several tracks to estimate drift independently of expansion. For a seamless period P, emit particles before time zero and evaluate age modulo P with stable seeds. Compare the last-to-first frame difference with ordinary adjacent frames. Check for synchronized respawns, visible tiling and an empty first frame.
+
+## Single images and flat graphics
+
+Measure normalized feature positions, layer order, contour width, palette and opacity relative to a known background. If a matte is ambiguous, test variants against dark and light backgrounds. Keep motion controls editable and disclose inferred timing. In a responsive transition, choose whether each radius scales with the short edge, long edge or diagonal. Check portrait, landscape and intermediate sizes.
+
+## Worked example for a spatial effect
+
+Consider a 60 fps study of a beam and a falling orb. The numbers below are example measurements, never defaults for other effects.
 
 ## Record before building
 

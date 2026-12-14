@@ -1,30 +1,32 @@
 # Reverse FX Everything
 
-**One Codex skill for turning footage into playable 3D effects.** Give Soulfist VFX a clip you can use and a target project. It guides Codex through measuring the camera, building the cast, comparing consecutive frames and testing the same effect after moving and aiming.
+**One Codex skill for reconstructing editable visual effects from a reference.** Bring a clip, a frame sequence or a still image and tell Codex where the effect should run. The same method applies to smoke, rain, magic, light, particle trails, screen transitions and motion graphics.
 
-[See the beam and dome examples](https://gamefx.ai/kits/reverse-fx-everything/) · [Read the skill](soulfist-vfx/SKILL.md) · [Study the technique](soulfist-vfx/references/meridian.md)
+[Get the kit](https://gamefx.ai/kits/reverse-fx-everything/) · [Read the skill](reverse-fx-everything/SKILL.md) · [Choose an effect model](reverse-fx-everything/references/field-guide.md)
 
 ## Install
 
 Paste this into Codex.
 
 ```text
-Use $skill-installer to install https://github.com/GameFXAI/reverse-fx-everything/tree/main/soulfist-vfx
+Use $skill-installer to install https://github.com/GameFXAI/reverse-fx-everything/tree/main/reverse-fx-everything
 ```
 
-Or copy the entire [soulfist-vfx](soulfist-vfx) folder into `~/.codex/skills/` (Windows uses `%USERPROFILE%\.codex\skills\`). Restart Codex to pick up the skill. For the frame-sheet helper install Python 3.10+ and run `python -m pip install numpy opencv-python` in your project environment.
+Or copy the inner [reverse-fx-everything](reverse-fx-everything) folder containing SKILL.md into `~/.codex/skills/` (Windows uses `%USERPROFILE%\.codex\skills\`). Restart Codex to pick up the skill. For the optional [video review helper](reverse-fx-everything/references/sheets.md), install Python 3.10+ and run `python -m pip install numpy opencv-python` in your project environment.
 
-## Try your first cast
+## Try it
 
-Attach a short clip with a clear windup, impact and aftermath. Open the project where the effect should run and ask Codex to do the following.
+Attach a reference you can use and open the project where the effect belongs.
 
 ```text
-Use $soulfist-vfx on the first complete cast in the attached clip. Work in this project's engine. If the project is empty, make a standalone Three.js scene. Match the original camera and timing first. Show me synchronized reference and render frames. Then let me walk, aim, cast with Q and orbit the same effect. Keep ground hits in world space. Include the run command, comparison and remaining misses.
+Use $reverse-fx-everything on my attached reference. Rebuild the effect as editable layers in this project. Match the reference view and timing first. Compare against the original, fix the biggest visible differences, then test in the target environment. Include run instructions and tell me what still differs.
 ```
 
-The skill includes a [frame-sheet tool](soulfist-vfx/references/sheets.md). Use it to compare the same contact at full speed and frame by frame. Check for silhouette, timing and depth errors before increasing glow. Keep the original video out of the playable scene.
+For rain, ask for a seamless loop with wind and ground splashes. For a glowing trail, ask to move the emitter and check the wake. For a UI transition, specify the target aspect ratios and which elements remain fixed.
 
-This package contains the workflow and tools only. Bring your own footage and any models you need. A single shot leaves depth and hidden surfaces uncertain. Verify results against the visible angle and test other angles separately. No exact-match guarantee.
+## Scope
+
+This repository contains the method, its guides and one Python helper. It includes no finished effect, game code, assets or footage. The skill guides a coding agent through implementation and verification. Results depend on the input and target renderer. Hidden surfaces and motion from a single image need to be inferred.
 
 ## License
 

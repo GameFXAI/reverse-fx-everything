@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reverse FX Everything"
+  short_description: "Rebuild editable visual effects from a reference"
+  default_prompt: "Use $reverse-fx-everything to reconstruct the effect in my reference, match its shape and timing, and verify it in the target environment."
